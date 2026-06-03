@@ -1,0 +1,24 @@
+Task 1 - Dataset Understanding Report
+==================================================
+
+Dataset file: Ecommerce_Sales_Prediction_Dataset.csv
+Rows: 1000, Columns: 7
+
+Columns and Data Types:
+          Column Data Type  Non-Null Count  Unique Values
+            Date       str            1000           1000
+Product_Category       str            1000              5
+           Price   float64            1000            992
+        Discount   float64            1000            907
+Customer_Segment       str            1000              3
+ Marketing_Spend   float64            1000           1000
+      Units_Sold     int64            1000             42
+
+Data Meaning:
+- Date: The date when the sales transaction occurred.
+- Product_Category: The product category sold (e.g., Sports, Toys, Electronics).
+- Price: Selling price of the product for that transaction.
+- Discount: Discount percentage or amount applied to the sale.
+- Customer_Segment: Customer group classification (e.g., Premium, Standard).
+- Marketing_Spend: Amount spent on marketing for that period/category.
+- Units_Sold: Number of product units sold on that date.
